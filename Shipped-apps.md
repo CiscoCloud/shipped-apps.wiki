@@ -56,7 +56,7 @@ $ git clone https://github.com/CiscoCloud/shipped-apps.git
 
     4.4. Spark-cassandra
 
-    $ dcos spark run --submit-args='--class com.cisco.shippedanalytics.demos.sparkcassandra.Run http://128.107.8.171/spark-cassandra-demo-with-dependencies.jar 173.37.41.54 hdfs://'
+        $ dcos spark run --submit-args='--class com.cisco.shippedanalytics.demos.sparkcassandra.Run http://128.107.8.171/spark-cassandra-demo-with-dependencies.jar 173.37.41.54 hdfs://'
 
 All results will be stored in hdfs:///demos
 

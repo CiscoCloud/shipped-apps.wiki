@@ -1,6 +1,7 @@
 To get fresh jar files, please go through next steps:
 
 1. Get source
+
     $ git clone https://github.com/CiscoCloud/shipped-apps.git
 
 2. Build it with maven
@@ -29,6 +30,7 @@ To get fresh jar files, please go through next steps:
 4. Run demo:
     4.0 Prerequisites
     Lambda cluster has /home/centos/demos directory with all needed files to run demos. Use next steps just in case.
+
     **NOTE**: Currently some ips are hardcoded for lambda cluster
 
     export appropriate $JAVA_HOME
@@ -45,7 +47,8 @@ To get fresh jar files, please go through next steps:
       (if needed, host and port can be specified like this hdfs://localhost:50070)    
 
     4.2 Spark
-    // Need to copy spark-demo-with-dependencies.jar to 128.107.8.171/usr/share/spark/  (it is already there so far)
+    
+    **NOTE**: Need to copy spark-demo-with-dependencies.jar to 128.107.8.171/usr/share/spark/  (it is already there so far)
 
         $ dcos spark run --submit-args='--class com.cisco.shippedanalytics.demos.spark.Run http://128.107.8.171/spark-demo-with-dependencies.jar'
 

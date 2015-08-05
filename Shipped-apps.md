@@ -28,26 +28,34 @@ $ git clone https://github.com/CiscoCloud/shipped-apps.git
     **NOTE**: Currently some ips are hardcoded for lambda cluster
 
     export appropriate $JAVA_HOME
+
     $ export JAVA_HOME=/opt/mesosphere/packages/java-[Press Tab]/usr/java/
 
     4.1 HDFS
+
     $ /opt/mesosphere/bin/hadoop jar hdfs-demo-with-dependencies.jar hdfs://
+
     or short
+
     $ hadoop jar hdfs-demo-with-dependencies.jar hdfs://
       (if needed, host and port can be specified like this hdfs://localhost:50070)    
 
     4.2 Spark
-    # Need to copy spark-demo-with-dependencies.jar to 128.107.8.171/usr/share/spark/  (it is already there so far)
+    // Need to copy spark-demo-with-dependencies.jar to 128.107.8.171/usr/share/spark/  (it is already there so far)
+
     $ dcos spark run --submit-args='--class com.cisco.shippedanalytics.demos.spark.Run http://128.107.8.171/spark-demo-with-dependencies.jar'
 
     4.3 Cassandra
     Next command should work on regular dcos cluster
+
     $ $JAVA_HOME/bin/java -jar cassandra-demo-with-dependencies.jar -n cassandra-dcos-node.cassandra.dcos.mesos
 
     In case of given lambda cluster:
+
     $ $JAVA_HOME/bin/java -jar cassandra-demo-with-dependencies.jar -n 173.37.41.54
 
     4.4. Spark-cassandra
+
     $ dcos spark run --submit-args='--class com.cisco.shippedanalytics.demos.sparkcassandra.Run http://128.107.8.171/spark-cassandra-demo-with-dependencies.jar 173.37.41.54 hdfs://'
 
 All results will be stored in hdfs:///demos

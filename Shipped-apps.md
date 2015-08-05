@@ -2,7 +2,7 @@ To get fresh jar files, please go through next steps:
 
 1. Get source
 
-    $ git clone https://github.com/CiscoCloud/shipped-apps.git
+        $ git clone https://github.com/CiscoCloud/shipped-apps.git
 
 2. Build it with maven
     2.1 install maven (in this example, version 3.3.3 will be installed)
